@@ -1,0 +1,813 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		6FD373BC88758BA11B91FDBD /* Pods_cam_3d_captureTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 25E78993166CAB96B658CD86 /* Pods_cam_3d_captureTests.framework */; };
+		8FF6345974642F9B72D9BB4A /* Pods_cam_3d_capture_cam_3d_captureUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 818B83F218A2FF9F0D2E6DDF /* Pods_cam_3d_capture_cam_3d_captureUITests.framework */; };
+		ABCD54389CD69274AC048E8F /* Pods_cam_3d_capture.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2D014BCA16B4B9A1775D3639 /* Pods_cam_3d_capture.framework */; };
+		F74346B22AC3E98F004443F0 /* cam_3d_captureApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F74346B12AC3E98F004443F0 /* cam_3d_captureApp.swift */; };
+		F74346B42AC3E98F004443F0 /* CameraView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F74346B32AC3E98F004443F0 /* CameraView.swift */; };
+		F74346B62AC3E991004443F0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F74346B52AC3E991004443F0 /* Assets.xcassets */; };
+		F74346B92AC3E991004443F0 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F74346B82AC3E991004443F0 /* Preview Assets.xcassets */; };
+		F74346C32AC3E991004443F0 /* cam_3d_captureTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F74346C22AC3E991004443F0 /* cam_3d_captureTests.swift */; };
+		F74346CD2AC3E991004443F0 /* cam_3d_captureUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F74346CC2AC3E991004443F0 /* cam_3d_captureUITests.swift */; };
+		F74346CF2AC3E991004443F0 /* cam_3d_captureUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F74346CE2AC3E991004443F0 /* cam_3d_captureUITestsLaunchTests.swift */; };
+		F74346DD2AC49F42004443F0 /* DataModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F74346DC2AC49F42004443F0 /* DataModel.swift */; };
+		F74346DF2AC49FC7004443F0 /* Camera.swift in Sources */ = {isa = PBXBuildFile; fileRef = F74346DE2AC49FC7004443F0 /* Camera.swift */; };
+		F74346E32AC4A275004443F0 /* ViewFinderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F74346E22AC4A275004443F0 /* ViewFinderView.swift */; };
+		F74346F92AC622BF004443F0 /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F74346F82AC622BF004443F0 /* HistoryView.swift */; };
+		F74346FB2AC625C9004443F0 /* FileController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F74346FA2AC625C9004443F0 /* FileController.swift */; };
+		F750CE5E2D8CD48B00F8F524 /* MQTTManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F750CE5D2D8CD48B00F8F524 /* MQTTManager.swift */; };
+		F750CE612D8D08E400F8F524 /* ZIPFoundation in Frameworks */ = {isa = PBXBuildFile; productRef = F750CE602D8D08E400F8F524 /* ZIPFoundation */; };
+		F7EA085F2B017412002926DE /* SettingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7EA085E2B017412002926DE /* SettingView.swift */; };
+		F7EA08612B019B5C002926DE /* SnapshotAnchor.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7EA08602B019B5C002926DE /* SnapshotAnchor.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F74346BF2AC3E991004443F0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F74346A62AC3E98F004443F0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F74346AD2AC3E98F004443F0;
+			remoteInfo = "cam-3d-capture";
+		};
+		F74346C92AC3E991004443F0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F74346A62AC3E98F004443F0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F74346AD2AC3E98F004443F0;
+			remoteInfo = "cam-3d-capture";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		25E78993166CAB96B658CD86 /* Pods_cam_3d_captureTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_cam_3d_captureTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		2D014BCA16B4B9A1775D3639 /* Pods_cam_3d_capture.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_cam_3d_capture.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		36B4CDF72565C414E074D812 /* Pods-cam-3d-capture-cam-3d-captureUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-cam-3d-capture-cam-3d-captureUITests.release.xcconfig"; path = "Target Support Files/Pods-cam-3d-capture-cam-3d-captureUITests/Pods-cam-3d-capture-cam-3d-captureUITests.release.xcconfig"; sourceTree = "<group>"; };
+		55A50A23AA1E3767C4C2A7A4 /* Pods-cam-3d-captureTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-cam-3d-captureTests.release.xcconfig"; path = "Target Support Files/Pods-cam-3d-captureTests/Pods-cam-3d-captureTests.release.xcconfig"; sourceTree = "<group>"; };
+		6C24CBE21F2097DAB8793A31 /* Pods-cam-3d-capture-cam-3d-captureUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-cam-3d-capture-cam-3d-captureUITests.debug.xcconfig"; path = "Target Support Files/Pods-cam-3d-capture-cam-3d-captureUITests/Pods-cam-3d-capture-cam-3d-captureUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		749885388BF569CF9A7109C7 /* Pods-cam-3d-captureTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-cam-3d-captureTests.debug.xcconfig"; path = "Target Support Files/Pods-cam-3d-captureTests/Pods-cam-3d-captureTests.debug.xcconfig"; sourceTree = "<group>"; };
+		818B83F218A2FF9F0D2E6DDF /* Pods_cam_3d_capture_cam_3d_captureUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_cam_3d_capture_cam_3d_captureUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		C4BF1A1972682C149D5AB583 /* Pods-cam-3d-capture.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-cam-3d-capture.release.xcconfig"; path = "Target Support Files/Pods-cam-3d-capture/Pods-cam-3d-capture.release.xcconfig"; sourceTree = "<group>"; };
+		CC154A24DCE44829BD71CB1E /* Pods-cam-3d-capture.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-cam-3d-capture.debug.xcconfig"; path = "Target Support Files/Pods-cam-3d-capture/Pods-cam-3d-capture.debug.xcconfig"; sourceTree = "<group>"; };
+		F732D34B2BC5F0CB001F16BB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		F74346AE2AC3E98F004443F0 /* cam-3d-capture.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "cam-3d-capture.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F74346B12AC3E98F004443F0 /* cam_3d_captureApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = cam_3d_captureApp.swift; sourceTree = "<group>"; };
+		F74346B32AC3E98F004443F0 /* CameraView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraView.swift; sourceTree = "<group>"; };
+		F74346B52AC3E991004443F0 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F74346B82AC3E991004443F0 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		F74346BE2AC3E991004443F0 /* cam-3d-captureTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "cam-3d-captureTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F74346C22AC3E991004443F0 /* cam_3d_captureTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = cam_3d_captureTests.swift; sourceTree = "<group>"; };
+		F74346C82AC3E991004443F0 /* cam-3d-captureUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "cam-3d-captureUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F74346CC2AC3E991004443F0 /* cam_3d_captureUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = cam_3d_captureUITests.swift; sourceTree = "<group>"; };
+		F74346CE2AC3E991004443F0 /* cam_3d_captureUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = cam_3d_captureUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		F74346DC2AC49F42004443F0 /* DataModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataModel.swift; sourceTree = "<group>"; };
+		F74346DE2AC49FC7004443F0 /* Camera.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Camera.swift; sourceTree = "<group>"; };
+		F74346E22AC4A275004443F0 /* ViewFinderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewFinderView.swift; sourceTree = "<group>"; };
+		F74346F82AC622BF004443F0 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		F74346FA2AC625C9004443F0 /* FileController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileController.swift; sourceTree = "<group>"; };
+		F74346FC2ACB7C1D004443F0 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		F750CE5D2D8CD48B00F8F524 /* MQTTManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MQTTManager.swift; sourceTree = "<group>"; };
+		F7EA085E2B017412002926DE /* SettingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingView.swift; sourceTree = "<group>"; };
+		F7EA08602B019B5C002926DE /* SnapshotAnchor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnapshotAnchor.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F74346AB2AC3E98F004443F0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ABCD54389CD69274AC048E8F /* Pods_cam_3d_capture.framework in Frameworks */,
+				F750CE612D8D08E400F8F524 /* ZIPFoundation in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F74346BB2AC3E991004443F0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6FD373BC88758BA11B91FDBD /* Pods_cam_3d_captureTests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F74346C52AC3E991004443F0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8FF6345974642F9B72D9BB4A /* Pods_cam_3d_capture_cam_3d_captureUITests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		41D936995347331A7A78221E /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				2D014BCA16B4B9A1775D3639 /* Pods_cam_3d_capture.framework */,
+				818B83F218A2FF9F0D2E6DDF /* Pods_cam_3d_capture_cam_3d_captureUITests.framework */,
+				25E78993166CAB96B658CD86 /* Pods_cam_3d_captureTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		F47ED218AD77D567A501C735 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				CC154A24DCE44829BD71CB1E /* Pods-cam-3d-capture.debug.xcconfig */,
+				C4BF1A1972682C149D5AB583 /* Pods-cam-3d-capture.release.xcconfig */,
+				6C24CBE21F2097DAB8793A31 /* Pods-cam-3d-capture-cam-3d-captureUITests.debug.xcconfig */,
+				36B4CDF72565C414E074D812 /* Pods-cam-3d-capture-cam-3d-captureUITests.release.xcconfig */,
+				749885388BF569CF9A7109C7 /* Pods-cam-3d-captureTests.debug.xcconfig */,
+				55A50A23AA1E3767C4C2A7A4 /* Pods-cam-3d-captureTests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		F74346A52AC3E98F004443F0 = {
+			isa = PBXGroup;
+			children = (
+				F74346FC2ACB7C1D004443F0 /* README.md */,
+				F74346B02AC3E98F004443F0 /* cam-3d-capture */,
+				F74346C12AC3E991004443F0 /* cam-3d-captureTests */,
+				F74346CB2AC3E991004443F0 /* cam-3d-captureUITests */,
+				F74346AF2AC3E98F004443F0 /* Products */,
+				F47ED218AD77D567A501C735 /* Pods */,
+				41D936995347331A7A78221E /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		F74346AF2AC3E98F004443F0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F74346AE2AC3E98F004443F0 /* cam-3d-capture.app */,
+				F74346BE2AC3E991004443F0 /* cam-3d-captureTests.xctest */,
+				F74346C82AC3E991004443F0 /* cam-3d-captureUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F74346B02AC3E98F004443F0 /* cam-3d-capture */ = {
+			isa = PBXGroup;
+			children = (
+				F732D34B2BC5F0CB001F16BB /* Info.plist */,
+				F74346B52AC3E991004443F0 /* Assets.xcassets */,
+				F74346DE2AC49FC7004443F0 /* Camera.swift */,
+				F74346B12AC3E98F004443F0 /* cam_3d_captureApp.swift */,
+				F74346B32AC3E98F004443F0 /* CameraView.swift */,
+				F74346DC2AC49F42004443F0 /* DataModel.swift */,
+				F74346E22AC4A275004443F0 /* ViewFinderView.swift */,
+				F74346B72AC3E991004443F0 /* Preview Content */,
+				F74346F82AC622BF004443F0 /* HistoryView.swift */,
+				F74346FA2AC625C9004443F0 /* FileController.swift */,
+				F7EA085E2B017412002926DE /* SettingView.swift */,
+				F7EA08602B019B5C002926DE /* SnapshotAnchor.swift */,
+				F750CE5D2D8CD48B00F8F524 /* MQTTManager.swift */,
+			);
+			path = "cam-3d-capture";
+			sourceTree = "<group>";
+		};
+		F74346B72AC3E991004443F0 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				F74346B82AC3E991004443F0 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		F74346C12AC3E991004443F0 /* cam-3d-captureTests */ = {
+			isa = PBXGroup;
+			children = (
+				F74346C22AC3E991004443F0 /* cam_3d_captureTests.swift */,
+			);
+			path = "cam-3d-captureTests";
+			sourceTree = "<group>";
+		};
+		F74346CB2AC3E991004443F0 /* cam-3d-captureUITests */ = {
+			isa = PBXGroup;
+			children = (
+				F74346CC2AC3E991004443F0 /* cam_3d_captureUITests.swift */,
+				F74346CE2AC3E991004443F0 /* cam_3d_captureUITestsLaunchTests.swift */,
+			);
+			path = "cam-3d-captureUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F74346AD2AC3E98F004443F0 /* cam-3d-capture */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F74346D22AC3E991004443F0 /* Build configuration list for PBXNativeTarget "cam-3d-capture" */;
+			buildPhases = (
+				55D4A03A24C1F263E4533C4C /* [CP] Check Pods Manifest.lock */,
+				F74346AA2AC3E98F004443F0 /* Sources */,
+				F74346AB2AC3E98F004443F0 /* Frameworks */,
+				F74346AC2AC3E98F004443F0 /* Resources */,
+				6F954E0C379447C4FF8B610E /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "cam-3d-capture";
+			packageProductDependencies = (
+				F750CE602D8D08E400F8F524 /* ZIPFoundation */,
+			);
+			productName = "cam-3d-capture";
+			productReference = F74346AE2AC3E98F004443F0 /* cam-3d-capture.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F74346BD2AC3E991004443F0 /* cam-3d-captureTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F74346D52AC3E991004443F0 /* Build configuration list for PBXNativeTarget "cam-3d-captureTests" */;
+			buildPhases = (
+				56763C756060629A6DFC24F6 /* [CP] Check Pods Manifest.lock */,
+				F74346BA2AC3E991004443F0 /* Sources */,
+				F74346BB2AC3E991004443F0 /* Frameworks */,
+				F74346BC2AC3E991004443F0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F74346C02AC3E991004443F0 /* PBXTargetDependency */,
+			);
+			name = "cam-3d-captureTests";
+			productName = "cam-3d-captureTests";
+			productReference = F74346BE2AC3E991004443F0 /* cam-3d-captureTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F74346C72AC3E991004443F0 /* cam-3d-captureUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F74346D82AC3E991004443F0 /* Build configuration list for PBXNativeTarget "cam-3d-captureUITests" */;
+			buildPhases = (
+				55794F8CBBA19C24C5AC1588 /* [CP] Check Pods Manifest.lock */,
+				F74346C42AC3E991004443F0 /* Sources */,
+				F74346C52AC3E991004443F0 /* Frameworks */,
+				F74346C62AC3E991004443F0 /* Resources */,
+				0C3704121F6A27923A6B7915 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F74346CA2AC3E991004443F0 /* PBXTargetDependency */,
+			);
+			name = "cam-3d-captureUITests";
+			productName = "cam-3d-captureUITests";
+			productReference = F74346C82AC3E991004443F0 /* cam-3d-captureUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F74346A62AC3E98F004443F0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1430;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					F74346AD2AC3E98F004443F0 = {
+						CreatedOnToolsVersion = 14.3.1;
+					};
+					F74346BD2AC3E991004443F0 = {
+						CreatedOnToolsVersion = 14.3.1;
+						TestTargetID = F74346AD2AC3E98F004443F0;
+					};
+					F74346C72AC3E991004443F0 = {
+						CreatedOnToolsVersion = 14.3.1;
+						TestTargetID = F74346AD2AC3E98F004443F0;
+					};
+				};
+			};
+			buildConfigurationList = F74346A92AC3E98F004443F0 /* Build configuration list for PBXProject "cam-3d-capture" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F74346A52AC3E98F004443F0;
+			packageReferences = (
+				F750CE5F2D8D085100F8F524 /* XCRemoteSwiftPackageReference "ZIPFoundation" */,
+			);
+			productRefGroup = F74346AF2AC3E98F004443F0 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F74346AD2AC3E98F004443F0 /* cam-3d-capture */,
+				F74346BD2AC3E991004443F0 /* cam-3d-captureTests */,
+				F74346C72AC3E991004443F0 /* cam-3d-captureUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F74346AC2AC3E98F004443F0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F74346B92AC3E991004443F0 /* Preview Assets.xcassets in Resources */,
+				F74346B62AC3E991004443F0 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F74346BC2AC3E991004443F0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F74346C62AC3E991004443F0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		0C3704121F6A27923A6B7915 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-cam-3d-capture-cam-3d-captureUITests/Pods-cam-3d-capture-cam-3d-captureUITests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-cam-3d-capture-cam-3d-captureUITests/Pods-cam-3d-capture-cam-3d-captureUITests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-cam-3d-capture-cam-3d-captureUITests/Pods-cam-3d-capture-cam-3d-captureUITests-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		55794F8CBBA19C24C5AC1588 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-cam-3d-capture-cam-3d-captureUITests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		55D4A03A24C1F263E4533C4C /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-cam-3d-capture-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		56763C756060629A6DFC24F6 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-cam-3d-captureTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		6F954E0C379447C4FF8B610E /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-cam-3d-capture/Pods-cam-3d-capture-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-cam-3d-capture/Pods-cam-3d-capture-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-cam-3d-capture/Pods-cam-3d-capture-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F74346AA2AC3E98F004443F0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F74346DF2AC49FC7004443F0 /* Camera.swift in Sources */,
+				F74346FB2AC625C9004443F0 /* FileController.swift in Sources */,
+				F74346B42AC3E98F004443F0 /* CameraView.swift in Sources */,
+				F74346B22AC3E98F004443F0 /* cam_3d_captureApp.swift in Sources */,
+				F7EA08612B019B5C002926DE /* SnapshotAnchor.swift in Sources */,
+				F74346F92AC622BF004443F0 /* HistoryView.swift in Sources */,
+				F7EA085F2B017412002926DE /* SettingView.swift in Sources */,
+				F74346DD2AC49F42004443F0 /* DataModel.swift in Sources */,
+				F74346E32AC4A275004443F0 /* ViewFinderView.swift in Sources */,
+				F750CE5E2D8CD48B00F8F524 /* MQTTManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F74346BA2AC3E991004443F0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F74346C32AC3E991004443F0 /* cam_3d_captureTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F74346C42AC3E991004443F0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F74346CF2AC3E991004443F0 /* cam_3d_captureUITestsLaunchTests.swift in Sources */,
+				F74346CD2AC3E991004443F0 /* cam_3d_captureUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F74346C02AC3E991004443F0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F74346AD2AC3E98F004443F0 /* cam-3d-capture */;
+			targetProxy = F74346BF2AC3E991004443F0 /* PBXContainerItemProxy */;
+		};
+		F74346CA2AC3E991004443F0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F74346AD2AC3E98F004443F0 /* cam-3d-capture */;
+			targetProxy = F74346C92AC3E991004443F0 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		F74346D02AC3E991004443F0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.4;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F74346D12AC3E991004443F0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.4;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F74346D32AC3E991004443F0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = CC154A24DCE44829BD71CB1E /* Pods-cam-3d-capture.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"cam-3d-capture/Preview Content\"";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "cam-3d-capture/Info.plist";
+				INFOPLIST_KEY_NSCameraUsageDescription = "For Image Capture and some AR features";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Access your photo lib";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiredDeviceCapabilities = arkit;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportsDocumentBrowser = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.3;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.cam-3d-capture";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F74346D42AC3E991004443F0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = C4BF1A1972682C149D5AB583 /* Pods-cam-3d-capture.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"cam-3d-capture/Preview Content\"";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "cam-3d-capture/Info.plist";
+				INFOPLIST_KEY_NSCameraUsageDescription = "For Image Capture and some AR features";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Access your photo lib";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiredDeviceCapabilities = arkit;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportsDocumentBrowser = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.3;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.cam-3d-capture";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F74346D62AC3E991004443F0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 749885388BF569CF9A7109C7 /* Pods-cam-3d-captureTests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.cam-3d-captureTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/cam-3d-capture.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/cam-3d-capture";
+			};
+			name = Debug;
+		};
+		F74346D72AC3E991004443F0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 55A50A23AA1E3767C4C2A7A4 /* Pods-cam-3d-captureTests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.cam-3d-captureTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/cam-3d-capture.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/cam-3d-capture";
+			};
+			name = Release;
+		};
+		F74346D92AC3E991004443F0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6C24CBE21F2097DAB8793A31 /* Pods-cam-3d-capture-cam-3d-captureUITests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.cam-3d-captureUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "cam-3d-capture";
+			};
+			name = Debug;
+		};
+		F74346DA2AC3E991004443F0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 36B4CDF72565C414E074D812 /* Pods-cam-3d-capture-cam-3d-captureUITests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.cam-3d-captureUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "cam-3d-capture";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F74346A92AC3E98F004443F0 /* Build configuration list for PBXProject "cam-3d-capture" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F74346D02AC3E991004443F0 /* Debug */,
+				F74346D12AC3E991004443F0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F74346D22AC3E991004443F0 /* Build configuration list for PBXNativeTarget "cam-3d-capture" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F74346D32AC3E991004443F0 /* Debug */,
+				F74346D42AC3E991004443F0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F74346D52AC3E991004443F0 /* Build configuration list for PBXNativeTarget "cam-3d-captureTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F74346D62AC3E991004443F0 /* Debug */,
+				F74346D72AC3E991004443F0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F74346D82AC3E991004443F0 /* Build configuration list for PBXNativeTarget "cam-3d-captureUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F74346D92AC3E991004443F0 /* Debug */,
+				F74346DA2AC3E991004443F0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		F750CE5F2D8D085100F8F524 /* XCRemoteSwiftPackageReference "ZIPFoundation" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/weichsel/ZIPFoundation.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.9.19;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		F750CE602D8D08E400F8F524 /* ZIPFoundation */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F750CE5F2D8D085100F8F524 /* XCRemoteSwiftPackageReference "ZIPFoundation" */;
+			productName = ZIPFoundation;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = F74346A62AC3E98F004443F0 /* Project object */;
+}

@@ -1,0 +1,6 @@
+framework module Pods_cam_3d_capture {
+  umbrella header "Pods-cam-3d-capture-umbrella.h"
+
+  export *
+  module * { export * }
+}

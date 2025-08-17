@@ -1,0 +1,6 @@
+framework module Pods_cam_3d_capture_cam_3d_captureUITests {
+  umbrella header "Pods-cam-3d-capture-cam-3d-captureUITests-umbrella.h"
+
+  export *
+  module * { export * }
+}
